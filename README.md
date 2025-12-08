@@ -29,7 +29,7 @@
 
 ## Built With
 
-My personal blogpage <a href="http://blogs.soumya-jit.tech/" target="_blank">blogs.soumyajit.tech</a> which features some of my developer blog posts and experiences.<br/>
+My personal blogpage <a href="https://bits-of-code-liart.vercel.app/" target="_blank">bits-of-code-liart.vercel.app</a> which features some of my developer blog posts and experiences.<br/>
 
 This project was built using these technologies.
 
@@ -70,3 +70,4 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## Usage Instructions
 
 To write your own blogs create a markdown file in `_content` folder with the specified format. 
+

@@ -20,12 +20,7 @@
 
 </center>
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/soumyajit4419/Bits-0f-C0de/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/soumyajit4419/Bits-0f-C0de/issues">Request Feature</a>
-</h3>
+
 
 ## Built With
 
@@ -70,4 +65,5 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## Usage Instructions
 
 To write your own blogs create a markdown file in `_content` folder with the specified format. 
+
 
